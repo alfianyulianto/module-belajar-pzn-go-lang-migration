@@ -1,0 +1,9 @@
+** Menginstall Golang Migrate **
+- Untuk menginstal Go-Lang Migrate sangat mudah, kita bisa gunakan perintah berikut :
+ go install -tags "database1,database2" github.com/golang-migrate/migrate/v4/cmd/migrate@latest
+- Sesuaikan dengan database yang ingin kita gunakan, bisa lebih dari satu dengan menggunakan tanda koma
+- https://github.com/golang-migrate/migrate/tree/master/cmd/migrate
+
+** Aplikasi Migrate **
+- Saat menginstall Go-Lang Migrate, secara otomatis terdapat file executable file di folder $GOPATH/bin/ dengan nama migrate
+- File migrate tersebut adalah aplikasi Go-Lang Migrate yang akan kita gunakan untuk membuat Database Migration

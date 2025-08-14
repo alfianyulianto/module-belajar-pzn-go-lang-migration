@@ -1,0 +1,4 @@
+** Rollback Migration **
+- Pada waktu misal terjadi masalah pada aplikasi kita, yang menyebabkan kita harus melakukan rollback perubahan, apa yang harus kita lakukan?
+- Fitur ini sudaha ada di Golang Migrate, jadi kita bisa menjalankan mode down untuk mekalukan rollback dengan perintah:
+ migrate -database "koneksidatabase" -path folder down

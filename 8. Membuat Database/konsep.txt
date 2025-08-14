@@ -1,0 +1,4 @@
+** Membuat Database **
+- Sebelum menjalankan Database Migration, sekarang kita perlu membuat dulu databasenya
+- Hal ini karena pembuatan database tidak dilakukan di database migration, biasanya dilakukan manual di awal
+- Pada kasus ini, kita menggunakan database mysql, dan kita perlu ubah juga koneksi ke database di aplikasi agar agar terhubung dengan database

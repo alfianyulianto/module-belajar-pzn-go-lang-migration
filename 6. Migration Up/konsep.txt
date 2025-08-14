@@ -1,0 +1,3 @@
+** Migration Up **
+- Saat kita membaut database migration, file dengan akhiran up adalah file yang harus kita isi dengan perubahan yang kita tambahkan
+- Misal, sekarang kita akan tambahkan table category, sesuai dengan aplikasi RESTful API yang sedang kita buat

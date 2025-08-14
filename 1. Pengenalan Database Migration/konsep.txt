@@ -1,0 +1,14 @@
+** Pengenalan Database Migration **
+- Saat ini kebanyakan aplikasi yang dibuat akan membutuhkan database
+- Saat aplikasi berjalan, biasanya database sudah siap digunakan, artinya table, kolom dan semua relasinya sudah dibuat di awal sebelum aplikasi dijalankan
+- Apa yang terjadi, misal pada saaat aplikasi sudah dijalankan, kita perlu menambah fitur baru, lalu butuh merubah struktur table di database
+- Biasanya kita akan mengubahnya didatabase langsung, lalu melakukan perubahan kode program
+- Hal ini mungkin terlihat sederhana, namun ketika skalanya sudah besar, dan anggota tim sudah banyak, maka perubahan langsung di database bukanlah hal yang sederhana
+- Kita harus melakukan tracking apa saja yang sudah berubah, dan memastikan semua anggota tim sudah tahu perubahannya, sehingga bisa dilakukan hal yang sama di masing-masing kompuer
+
+** Keuntungan Database Migration **
+- Oleh karena itu database migration sangat dibuthkan
+- Database migration adalah mekanisme untuk melakukan tracking perubahan struktur database, dari mulai awal dibuat sampai perubahan terakhir yang dilakukan
+- Mirip seperti Git, dimana melakukan tracking semua perubahan kode program
+- Dengan menggunakan database migration, semua tim member bisa melihat perubahan struktur databse, dan bisa dengan mudah menjalankan perubahan tersebut di tiap komputer masing-masing
+- Selain itu, dengan adanya database migration, kita bisa melakukan review terlebih dahulu, sebelum menjalankan perubahan di database, jaga-jaga ada perubahan yang salah, yang bisa berdampak berbahaya ke database

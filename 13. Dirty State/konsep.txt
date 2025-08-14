@@ -1,0 +1,18 @@
+** Dirty State **
+- Saat kita membuat database migration kadang kesalahan sering terjadi
+- Misal saja, kita melaukan typo sehingga membuat perintah SQL nya salah
+- Jika kita terlanjur menjalankan database migration maka state akan berubah menjadi Dirty State
+- State dimana kita tidak bisa melakukan up dan down
+- Pada kasus ini kita memberbaiki manual, kenapa harus manual? Karena tidak ada cara otomatis memperbaikinya
+
+** Permasalahan **
+- Permasalahan migration ini adalah, kita membuat dua table di file migration, pada pembuatan table pertama sukses, namun pada table kedua gagal
+- Artinya file migration tidak sempurna, dan kita juga tidak bisa melakukan rollback, karena table kedua belum sukses dibuat
+- Pada kondisi ini, terjadi yang namanya Dirty State, dimana kita tidak bisa melakukan up atau down yang perlu kita lakukan adalah memperbaiki secara manual
+
+** Mengubah Versi **
+- Setelah kita memperbaiki secara manual, selanjutnya kita perlu mengubah versi migration di table schema_migrations
+- Kita bisa lakukan manual atau bisa otomatis menggunakan perintah :
+ migrate -database "koneksidatabase" -path folder force versi
+- Dimana versi adalah versi dari file database migration
+- Pada kassus ini kita akan gunakan satu versi sebelum migration gagal

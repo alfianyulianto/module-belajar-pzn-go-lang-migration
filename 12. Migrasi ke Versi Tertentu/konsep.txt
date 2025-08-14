@@ -1,0 +1,8 @@
+** Mirasi ke Versi Tertentu **
+- Saat menggunakan versi up atau down secara otomatis akan melakukan migrasi seluruh file
+- Kada pada kenyataan, kita ingin melakukan up atau down ke versi tertentu saja
+- Misal kita ingin melakukan roolback, mungkin kita hanya melaukan rollback satu versi saja, tidak mau melakukan rollback semua versi
+- Untuk kasus ini setelah perintah up atau down, kita bisa memasukan angka yaitu jumlah migration yang ingin kita eksekusi
+
+* untuk melakukan up 2 table *
+- migrate -database "mysql://root@tcp(localhost:3306)/belajar_golang_database_migration" -path db/migrations up 2

@@ -1,0 +1,5 @@
+** Migration State **
+- Saat kita sudah melakukan migration, lalu kita menambahkan file migration, apa yang terjadi ketika menjalankan migration lagi?
+- Golang Migrate akan menyimpan state terakhir kita menjalankan database migration, artinya tidak akan dijalankan lagi dari awal lagi, melainkan file terakhir yang sukses di migration
+- Jadi kita tidak perlu takut akan dijalankan lagi, jadi tidak perlu dihapus file migration lamanya
+- Semua informasi state tersebut disimpan dalam table schema_migrations

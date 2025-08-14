@@ -1,0 +1,12 @@
+** Membaut Database Migration **
+- Untuk membuat Database Migration, kita bisa gunakan perintah
+ migrate create -ext sql -dir db/migrations name_file_migration
+- -ext adalah file extention artinya kita butuh file .sql
+- Jika kita menggunakan database MySQL atau PpostgesSQL maka file extention nya adalah sql. Jika MongoDB mungkin file extention nya adalah json
+- -dir adalah folder tempat disimpan
+- Usahakan tidak ada spasi untuk nama file migration
+
+** File Migration **
+- File migration akan diawali dengan waktu ketika membuat file migration, lalu diikuti dengan nama migration, dan diakhiri dengan tipe migration
+- misal 20250806035833_create_table_category.up.sql
+- Kenapa diawali dengan waktu? Agar file migration selalu berurut sesuai waktu kita membuat file migration tersebut
